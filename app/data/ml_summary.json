@@ -1,11 +1,11 @@
 {
- "data_until": "2026-12-03",
- "days_of_data": 56,
- "train_flights": 46128,
- "train_days": 54,
- "test_flights": 1447,
+ "data_until": "2026-12-09",
+ "days_of_data": 59,
+ "train_flights": 48479,
+ "train_days": 57,
+ "test_flights": 1790,
  "test_days": 2,
- "test_late_pct": 42.1,
+ "test_late_pct": 41.2,
  "best_model": "Random forest",
  "flag_share_pct": 20,
  "features": 20
