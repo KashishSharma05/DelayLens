@@ -6356,15 +6356,16 @@ flight_date,airport,airline_name,flights,tracked_flights,late_flights,cancelled_
 2026-12-09,BLR,SWISS,1,1,1,0,36
 2026-12-09,BLR,Thai AirAsia,1,0,0,0,0
 2026-12-09,BLR,Thai  International,2,1,1,0,30
+2026-12-09,BLR,VietJetAir,1,1,1,0,103
 2026-12-09,BLR,Virgin Atlantic,1,1,0,0,0
 2026-12-09,BOM,Air Arabia,2,2,2,0,106
 2026-12-09,BOM,Air Astana,1,1,1,0,45
 2026-12-09,BOM,Air France,1,1,0,0,0
-2026-12-09,BOM,Air India,113,113,73,0,4042
+2026-12-09,BOM,Air India,114,114,74,0,4097
 2026-12-09,BOM,Air India Express,28,28,17,0,1409
 2026-12-09,BOM,Air Mauritius,1,1,1,0,33
 2026-12-09,BOM,Air Tanzania,1,1,1,0,318
-2026-12-09,BOM,Akasa Air,32,32,20,0,1394
+2026-12-09,BOM,Akasa Air,33,33,21,0,1454
 2026-12-09,BOM,ANA,1,1,1,0,43
 2026-12-09,BOM,AZAL Azerbaijan,1,1,1,0,59
 2026-12-09,BOM,British,3,3,2,0,96
@@ -6372,18 +6373,19 @@ flight_date,airport,airline_name,flights,tracked_flights,late_flights,cancelled_
 2026-12-09,BOM,EgyptAir,1,1,0,0,0
 2026-12-09,BOM,Emirates,5,5,4,0,189
 2026-12-09,BOM,Ethiopian,2,2,1,0,31
-2026-12-09,BOM,Etihad,3,3,1,0,77
+2026-12-09,BOM,Etihad,4,4,2,0,244
 2026-12-09,BOM,flyadeal,1,1,1,0,39
 2026-12-09,BOM,flydubai,1,1,1,0,88
 2026-12-09,BOM,flynas,1,1,0,0,0
 2026-12-09,BOM,Gulf Air,2,2,2,0,93
-2026-12-09,BOM,IndiGo,186,186,119,0,6733
+2026-12-09,BOM,IndiGo,189,189,122,0,6894
 2026-12-09,BOM,Jazeera,1,1,0,0,0
 2026-12-09,BOM,Kenya,1,1,1,0,106
 2026-12-09,BOM,KLM,1,1,1,0,36
 2026-12-09,BOM,Kuwait,1,1,0,0,0
 2026-12-09,BOM,Lufthansa,2,2,2,0,151
-2026-12-09,BOM,Malaysia,1,1,1,0,52
+2026-12-09,BOM,Malaysia,2,2,2,0,97
+2026-12-09,BOM,Malindo Air,1,1,1,0,116
 2026-12-09,BOM,Nepal,1,1,1,0,75
 2026-12-09,BOM,Oman Air,2,2,2,0,154
 2026-12-09,BOM,Qatar,1,1,1,0,66
@@ -6396,7 +6398,7 @@ flight_date,airport,airline_name,flights,tracked_flights,late_flights,cancelled_
 2026-12-09,BOM,SriLankan,2,2,2,0,150
 2026-12-09,BOM,Star Air,1,1,1,0,239
 2026-12-09,BOM,SWISS,1,1,0,0,0
-2026-12-09,BOM,Thai  International,1,1,1,0,34
+2026-12-09,BOM,Thai  International,2,2,2,0,79
 2026-12-09,BOM,Thai Vietjet Air,2,2,2,0,156
 2026-12-09,BOM,Turkish,1,1,1,0,70
 2026-12-09,BOM,VietJetAir,1,1,1,0,33
@@ -6435,3 +6437,112 @@ flight_date,airport,airline_name,flights,tracked_flights,late_flights,cancelled_
 2026-12-09,HYD,Thai AirAsia,1,0,0,0,0
 2026-12-09,HYD,Thai  International,2,1,1,0,36
 2026-12-09,HYD,Vietnam,1,0,0,0,0
+2026-12-10,BLR,Air Arabia,1,1,1,0,55
+2026-12-10,BLR,Air France,1,1,1,0,41
+2026-12-10,BLR,Air India,30,27,12,0,648
+2026-12-10,BLR,Air India Express,85,67,44,0,3905
+2026-12-10,BLR,Akasa Air,42,20,10,0,673
+2026-12-10,BLR,Alliance Air,5,2,2,0,505
+2026-12-10,BLR,Blue Dart Aviation,3,3,0,0,0
+2026-12-10,BLR,British,2,2,1,0,116
+2026-12-10,BLR,Cathay Pacific,1,1,1,0,40
+2026-12-10,BLR,Emirates,3,3,3,0,118
+2026-12-10,BLR,Etihad,3,3,1,0,34
+2026-12-10,BLR,Ghodawat Enterprises,4,4,0,0,0
+2026-12-10,BLR,Gulf Air,2,2,0,0,0
+2026-12-10,BLR,IndiGo,192,185,116,0,9036
+2026-12-10,BLR,Japan Airlines,1,1,1,0,68
+2026-12-10,BLR,Jazeera,1,1,0,0,0
+2026-12-10,BLR,KLM,2,2,1,0,119
+2026-12-10,BLR,Kuwait,1,1,1,0,178
+2026-12-10,BLR,Lufthansa,2,2,2,0,158
+2026-12-10,BLR,Malaysia,1,0,0,0,0
+2026-12-10,BLR,Malindo Air,1,0,0,0,0
+2026-12-10,BLR,Nepal,1,1,1,0,50
+2026-12-10,BLR,Oman Air,2,1,0,0,0
+2026-12-10,BLR,Qantas,1,1,1,0,37
+2026-12-10,BLR,Qatar,1,0,0,0,0
+2026-12-10,BLR,Quikjet,1,1,0,0,0
+2026-12-10,BLR,SalamAir,1,0,0,0,0
+2026-12-10,BLR,Saudi Arabian,1,1,0,0,0
+2026-12-10,BLR,SF Airlines,1,1,0,0,0
+2026-12-10,BLR,Singapore,2,2,1,0,32
+2026-12-10,BLR,SpiceJet,15,0,0,0,0
+2026-12-10,BLR,SriLankan,2,2,1,0,105
+2026-12-10,BLR,Star Air,6,2,0,0,0
+2026-12-10,BLR,Thai AirAsia,1,1,1,0,38
+2026-12-10,BLR,Thai  International,1,1,0,0,0
+2026-12-10,BLR,Virgin Atlantic,1,1,1,0,47
+2026-12-10,BOM,Air Arabia,2,2,2,0,94
+2026-12-10,BOM,Air France,2,2,1,0,40
+2026-12-10,BOM,Air India,110,110,68,0,3485
+2026-12-10,BOM,Air India Express,27,27,15,0,1166
+2026-12-10,BOM,Air Tanzania,1,1,1,0,285
+2026-12-10,BOM,Akasa Air,34,34,21,0,1225
+2026-12-10,BOM,Alliance Air,2,2,2,0,84
+2026-12-10,BOM,ANA,1,1,1,0,43
+2026-12-10,BOM,AZAL Azerbaijan,1,1,1,0,33
+2026-12-10,BOM,British,3,3,2,0,78
+2026-12-10,BOM,Cathay Pacific,1,1,1,0,60
+2026-12-10,BOM,EgyptAir,1,1,0,0,0
+2026-12-10,BOM,Emirates,5,5,4,0,280
+2026-12-10,BOM,Ethiopian,2,2,1,0,32
+2026-12-10,BOM,Etihad,4,4,1,0,40
+2026-12-10,BOM,flyadeal,1,1,1,0,185
+2026-12-10,BOM,flynas,1,1,1,0,58
+2026-12-10,BOM,Gulf Air,2,2,1,0,51
+2026-12-10,BOM,IndiGo,189,188,102,1,6866
+2026-12-10,BOM,Jazeera,1,1,0,0,0
+2026-12-10,BOM,Kenya,1,1,1,0,203
+2026-12-10,BOM,KLM,1,1,1,0,31
+2026-12-10,BOM,Kuwait,1,1,0,0,0
+2026-12-10,BOM,Lufthansa,2,2,1,0,146
+2026-12-10,BOM,Oman Air,2,2,1,0,57
+2026-12-10,BOM,Qatar,1,1,1,0,38
+2026-12-10,BOM,Riyadh Air,1,1,1,0,30
+2026-12-10,BOM,Royal Jordanian,1,1,0,0,0
+2026-12-10,BOM,SalamAir,1,1,1,0,34
+2026-12-10,BOM,Saudi Arabian,2,2,0,0,0
+2026-12-10,BOM,Singapore,1,1,1,0,43
+2026-12-10,BOM,SpiceJet,8,0,0,8,0
+2026-12-10,BOM,SriLankan,2,2,2,0,115
+2026-12-10,BOM,SWISS,1,1,0,0,0
+2026-12-10,BOM,Thai  International,2,2,1,0,32
+2026-12-10,BOM,Thai Vietjet Air,1,1,1,0,67
+2026-12-10,BOM,Turkish,1,1,1,0,67
+2026-12-10,BOM,Uganda,1,1,1,0,115
+2026-12-10,BOM,VietJetAir,1,1,0,0,0
+2026-12-10,BOM,Vietnam,1,1,0,0,0
+2026-12-10,BOM,Virgin Atlantic,2,2,1,0,51
+2026-12-10,HYD,Air Arabia,1,1,1,0,66
+2026-12-10,HYD,AirAsia,1,0,0,0,0
+2026-12-10,HYD,Air India,14,11,2,0,101
+2026-12-10,HYD,Air India Express,17,13,9,0,515
+2026-12-10,HYD,Akasa Air,3,0,0,0,0
+2026-12-10,HYD,Alliance Air,4,0,0,0,0
+2026-12-10,HYD,Blue Dart Aviation,1,1,0,0,0
+2026-12-10,HYD,British,1,1,0,0,0
+2026-12-10,HYD,Cathay Pacific,1,1,1,0,96
+2026-12-10,HYD,Emirates,3,2,1,0,71
+2026-12-10,HYD,Ethiopian,1,0,0,0,0
+2026-12-10,HYD,Etihad,1,1,0,0,0
+2026-12-10,HYD,flyadeal,2,1,0,0,0
+2026-12-10,HYD,flydubai,1,1,1,0,45
+2026-12-10,HYD,flynas,2,2,1,0,59
+2026-12-10,HYD,Ghodawat Enterprises,2,2,0,0,0
+2026-12-10,HYD,IndiGo,173,122,29,0,1468
+2026-12-10,HYD,Jazeera,1,0,0,0,0
+2026-12-10,HYD,Kuwait,1,1,0,0,0
+2026-12-10,HYD,Lufthansa,1,1,1,0,44
+2026-12-10,HYD,Malaysia,1,0,0,0,0
+2026-12-10,HYD,Nok Air,1,0,0,0,0
+2026-12-10,HYD,Oman Air,1,0,0,0,0
+2026-12-10,HYD,Qatar,1,0,0,0,0
+2026-12-10,HYD,SalamAir,1,0,0,0,0
+2026-12-10,HYD,Saudi Arabian,1,0,0,0,0
+2026-12-10,HYD,Singapore,2,1,1,0,35
+2026-12-10,HYD,SpiceJet,5,0,0,1,0
+2026-12-10,HYD,SriLankan,1,0,0,0,0
+2026-12-10,HYD,Star Air,2,0,0,0,0
+2026-12-10,HYD,Thai  International,1,0,0,0,0
+2026-12-10,HYD,VietJetAir,1,0,0,0,0

@@ -1,21 +1,21 @@
 feature,importance
-This flight number: late rate on earlier days,0.0601
-This hour at this airport: late rate on earlier days,0.0266
-Airport,0.022
-Hour of departure,0.0196
-Airline at this airport: late rate on earlier days,0.0162
-Airport: departures in the last few hours,0.013
-Temperature,0.0122
-Airline,0.0082
-Destination,0.0065
-Airport: late rate in the last few hours,0.0053
-Wind gusts,0.0047
-Visibility,0.0032
-Previous flight: minutes late on arrival,0.0029
-This flight number: days seen before,0.002
-Aircraft arrived late from its previous flight,0.002
-International flight,0.0018
-Day of the week,0.0014
-Aircraft's previous flight is known,0.0007
+This flight number: late rate on earlier days,0.1268
+Airport: late rate in the last few hours,0.0357
+This hour at this airport: late rate on earlier days,0.0206
+Aircraft arrived late from its previous flight,0.0099
+Airport: departures in the last few hours,0.0083
+Airline,0.0068
+Airline at this airport: late rate on earlier days,0.0056
+Temperature,0.0053
+Destination,0.0043
+Previous flight: minutes late on arrival,0.0036
+Hour of departure,0.0026
+Wind gusts,0.0019
+Airport,0.0013
+International flight,0.0012
+Aircraft's previous flight is known,0.0008
+Day of the week,-0.0
 Rain forecast for the hour,0.0
-Weather condition,0.0
+Visibility,0.0
+Weather condition,-0.0003
+This flight number: days seen before,-0.0005
