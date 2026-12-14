@@ -43,3 +43,4 @@ data_until,days_of_data,train_flights,test_flights,best_model,roc_auc,average_pr
 2026-12-09,59,48479,1790,Random forest,0.8568,0.8275,43.0,0.8507
 2026-12-10,60,49367,1832,Neural network (MLP),0.822,0.8206,37.2,0.7886
 2026-12-11,61,50279,1836,Neural network (MLP),0.7766,0.7718,32.0,0.7163
+2026-12-13,63,52125,1822,Gradient boosting,0.7807,0.7132,37.0,0.7004
