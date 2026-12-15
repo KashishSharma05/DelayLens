@@ -1,5 +1,7 @@
 # DelayLens: AI Flight Delay Analyst for Indian Airports
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=india-airport-delays)
+
 **See why flights run late.** DelayLens tracks every departure from Mumbai, Bengaluru and Hyderabad against its schedule, joins each flight to the weather at that hour, to the same aircraft's previous flight and to the day's news, and lets you search, compare and ask questions in plain English. A scheduled job adds a new day of data every morning.
 
 **Live site:** https://kashishsharma05-delaylens-appsite-zwdjiv.streamlit.app/
