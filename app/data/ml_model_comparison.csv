@@ -1,6 +1,6 @@
 model,roc_auc,average_precision,late_flights_found_pct,flagged_that_were_late_pct
-Rule of thumb: this flight's past late rate,0.6534,0.5928,32.2,66.4
-Logistic regression,0.6871,0.5886,30.8,63.5
-Random forest,0.6833,0.605,32.3,66.7
-Gradient boosting,0.6997,0.6213,32.4,67.0
-Neural network (MLP),0.6974,0.6197,33.1,68.4
+Rule of thumb: this flight's past late rate,0.8016,0.687,41.6,73.9
+Logistic regression,0.8189,0.7258,42.8,76.1
+Random forest,0.8191,0.726,42.8,76.1
+Gradient boosting,0.824,0.7401,44.4,78.8
+Neural network (MLP),0.8172,0.7326,43.7,77.7
