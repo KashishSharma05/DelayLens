@@ -1,13 +1,13 @@
 airport,weather_condition,flights,tracked_flights,late_flights,cancelled_flights,late_minutes
-BLR,dry and calm,26136,17700,3899,9,248555
+BLR,dry and calm,26474,17979,3989,10,253592
 BLR,light rain,3727,2457,457,3,26714
-BLR,low visibility,922,642,211,0,17042
+BLR,low visibility,1018,713,218,0,17331
 BLR,rain,23,19,7,0,300
 BLR,strong wind,59,48,6,0,236
 BLR,thunderstorm,42,31,6,0,308
-BOM,dry and calm,29215,26198,12524,747,782644
+BOM,dry and calm,29627,26200,12525,747,782717
 BOM,light rain,966,772,340,17,20834
 BOM,low visibility,25,24,3,0,394
-HYD,dry and calm,16126,11444,2000,62,117391
+HYD,dry and calm,16378,11621,2045,62,120409
 HYD,light rain,994,782,125,3,6485
 HYD,strong wind,16,11,2,0,95
