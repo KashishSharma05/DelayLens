@@ -50,3 +50,4 @@ data_until,days_of_data,train_flights,test_flights,best_model,roc_auc,average_pr
 2026-12-19,69,57560,1846,Random forest,0.8039,0.7285,42.2,0.7978
 2026-12-20,70,58501,1441,Gradient boosting,0.8279,0.6718,49.8,0.7983
 2026-12-21,71,59414,1057,Random forest,0.7508,0.5123,50.0,0.7463
+2026-12-22,72,59946,1461,Random forest,0.7868,0.6951,42.6,0.7752
