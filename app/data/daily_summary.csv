@@ -7789,12 +7789,13 @@ flight_date,airport,airline_name,flights,tracked_flights,late_flights,cancelled_
 2026-12-22,BLR,Etihad,3,3,1,0,32
 2026-12-22,BLR,Ghodawat Enterprises,3,3,0,0,0
 2026-12-22,BLR,Gulf Air,2,2,1,0,45
-2026-12-22,BLR,IndiGo,206,191,61,0,2689
+2026-12-22,BLR,IndiGo,207,192,62,0,2735
 2026-12-22,BLR,Japan Airlines,1,1,1,0,52
 2026-12-22,BLR,KLM,1,0,0,0,0
 2026-12-22,BLR,Kuwait,1,1,1,0,43
 2026-12-22,BLR,Lufthansa,1,1,1,0,55
 2026-12-22,BLR,Malaysia,1,1,0,0,0
+2026-12-22,BLR,Malindo Air,1,1,1,0,85
 2026-12-22,BLR,Nepal,1,1,1,0,67
 2026-12-22,BLR,Oman Air,1,1,0,0,0
 2026-12-22,BLR,Qantas,1,1,1,0,46
@@ -7812,10 +7813,10 @@ flight_date,airport,airline_name,flights,tracked_flights,late_flights,cancelled_
 2026-12-22,BLR,Vietnam,1,1,0,0,0
 2026-12-22,BOM,Air Arabia,2,2,2,0,145
 2026-12-22,BOM,Air France,1,1,0,0,0
-2026-12-22,BOM,Air India,114,114,55,0,3177
+2026-12-22,BOM,Air India,115,115,56,0,3231
 2026-12-22,BOM,Air India Express,26,26,17,0,847
 2026-12-22,BOM,Air Tanzania,1,1,1,0,231
-2026-12-22,BOM,Akasa Air,35,35,23,0,1125
+2026-12-22,BOM,Akasa Air,36,36,24,0,1233
 2026-12-22,BOM,ANA,1,1,1,0,42
 2026-12-22,BOM,AZAL Azerbaijan,1,1,1,0,34
 2026-12-22,BOM,British,3,3,2,0,110
@@ -7827,22 +7828,24 @@ flight_date,airport,airline_name,flights,tracked_flights,late_flights,cancelled_
 2026-12-22,BOM,flynas,1,1,0,0,0
 2026-12-22,BOM,Gulf Air,2,2,0,0,0
 2026-12-22,BOM,I A W,1,1,1,0,772
-2026-12-22,BOM,IndiGo,190,188,99,1,5353
+2026-12-22,BOM,IndiGo,193,191,102,1,5498
 2026-12-22,BOM,Jazeera,1,1,1,0,52
 2026-12-22,BOM,Kenya,1,1,1,0,39
 2026-12-22,BOM,KLM,1,1,1,0,47
 2026-12-22,BOM,Kuwait,2,2,0,0,0
 2026-12-22,BOM,Lufthansa,2,2,2,0,149
+2026-12-22,BOM,Malaysia,1,1,1,0,88
+2026-12-22,BOM,Malindo Air,1,1,1,0,139
 2026-12-22,BOM,Oman Air,2,2,1,0,40
 2026-12-22,BOM,Qatar,1,1,1,0,70
 2026-12-22,BOM,Riyadh Air,1,1,1,0,36
 2026-12-22,BOM,Royal Jordanian,1,1,1,0,52
 2026-12-22,BOM,SalamAir,1,1,1,0,47
 2026-12-22,BOM,Saudi Arabian,2,2,1,0,76
-2026-12-22,BOM,Singapore,1,1,0,0,0
+2026-12-22,BOM,Singapore,2,2,0,0,0
 2026-12-22,BOM,SriLankan,2,2,2,0,89
 2026-12-22,BOM,SWISS,1,1,0,0,0
-2026-12-22,BOM,Thai  International,1,1,0,0,0
+2026-12-22,BOM,Thai  International,2,2,1,0,82
 2026-12-22,BOM,Thai Vietjet Air,1,1,1,0,94
 2026-12-22,BOM,Turkish,1,1,1,0,34
 2026-12-22,BOM,VietJetAir,1,1,0,0,0
@@ -7877,3 +7880,114 @@ flight_date,airport,airline_name,flights,tracked_flights,late_flights,cancelled_
 2026-12-22,HYD,Star Air,1,0,0,0,0
 2026-12-22,HYD,Thai  International,1,0,0,0,0
 2026-12-22,HYD,VietJetAir,1,0,0,0,0
+2026-12-23,BLR,Air Arabia,1,1,0,0,0
+2026-12-23,BLR,AirAsia,1,1,1,0,33
+2026-12-23,BLR,Air France,1,1,0,0,0
+2026-12-23,BLR,Air India,29,26,12,0,883
+2026-12-23,BLR,Air India Express,82,67,24,0,1646
+2026-12-23,BLR,Akasa Air,48,9,3,0,155
+2026-12-23,BLR,Alliance Air,6,0,0,0,0
+2026-12-23,BLR,Blue Dart Aviation,2,2,0,0,0
+2026-12-23,BLR,British,3,2,1,0,240
+2026-12-23,BLR,Cathay Pacific,1,1,1,0,41
+2026-12-23,BLR,EAT Leipzig,1,1,0,0,0
+2026-12-23,BLR,Emirates,3,3,1,0,69
+2026-12-23,BLR,Ethiopian,1,1,0,0,0
+2026-12-23,BLR,Etihad,2,2,1,0,37
+2026-12-23,BLR,Ghodawat Enterprises,6,6,0,0,0
+2026-12-23,BLR,Gulf Air,2,2,1,0,35
+2026-12-23,BLR,IndiGo,204,197,49,0,2588
+2026-12-23,BLR,Japan Airlines,1,1,0,0,0
+2026-12-23,BLR,KLM,1,1,0,0,0
+2026-12-23,BLR,Kuwait,1,1,0,0,0
+2026-12-23,BLR,Lufthansa,2,2,2,0,113
+2026-12-23,BLR,Malaysia,2,1,1,0,50
+2026-12-23,BLR,Oman Air,2,1,0,0,0
+2026-12-23,BLR,Qatar,2,0,0,0,0
+2026-12-23,BLR,Quikjet,1,1,0,0,0
+2026-12-23,BLR,Saudi Arabian,1,1,1,0,45
+2026-12-23,BLR,SF Airlines,1,1,0,0,0
+2026-12-23,BLR,Singapore,2,2,0,0,0
+2026-12-23,BLR,SpiceJet,16,0,0,0,0
+2026-12-23,BLR,SriLankan,1,1,0,0,0
+2026-12-23,BLR,Star Air,6,3,1,0,50
+2026-12-23,BLR,SWISS,1,1,1,0,41
+2026-12-23,BLR,Thai  International,2,2,2,0,78
+2026-12-23,BLR,Virgin Atlantic,1,1,0,0,0
+2026-12-23,BOM,Air Arabia,2,2,2,0,220
+2026-12-23,BOM,Air Astana,1,1,1,0,50
+2026-12-23,BOM,Air France,1,1,1,0,130
+2026-12-23,BOM,Air India,119,117,70,2,3854
+2026-12-23,BOM,Air India Express,29,27,17,2,1136
+2026-12-23,BOM,Air Mauritius,1,1,0,0,0
+2026-12-23,BOM,Air Tanzania,1,1,1,0,168
+2026-12-23,BOM,Akasa Air,33,33,24,0,1262
+2026-12-23,BOM,ANA,1,1,1,0,42
+2026-12-23,BOM,AZAL Azerbaijan,1,1,1,0,72
+2026-12-23,BOM,British,3,3,3,0,266
+2026-12-23,BOM,Cathay Pacific,1,1,1,0,55
+2026-12-23,BOM,EgyptAir,1,1,1,0,32
+2026-12-23,BOM,Emirates,5,5,2,0,95
+2026-12-23,BOM,Ethiopian,2,2,0,0,0
+2026-12-23,BOM,Etihad,4,4,2,0,76
+2026-12-23,BOM,flyadeal,1,1,1,0,56
+2026-12-23,BOM,flydubai,1,1,0,0,0
+2026-12-23,BOM,flynas,1,1,0,0,0
+2026-12-23,BOM,Gulf Air,2,2,1,0,52
+2026-12-23,BOM,I A W,1,0,0,1,0
+2026-12-23,BOM,IndiGo,191,185,114,5,7527
+2026-12-23,BOM,Jazeera,1,1,1,0,37
+2026-12-23,BOM,Kenya,1,1,1,0,39
+2026-12-23,BOM,KLM,1,1,1,0,32
+2026-12-23,BOM,Kuwait,2,2,0,0,0
+2026-12-23,BOM,Lufthansa,2,2,2,0,570
+2026-12-23,BOM,Malaysia,1,1,0,0,0
+2026-12-23,BOM,Nepal,1,1,1,0,71
+2026-12-23,BOM,Oman Air,2,2,1,0,34
+2026-12-23,BOM,Philippine,1,1,0,0,0
+2026-12-23,BOM,Qatar,1,1,1,0,39
+2026-12-23,BOM,Riyadh Air,1,1,1,0,68
+2026-12-23,BOM,SalamAir,1,1,0,0,0
+2026-12-23,BOM,SAS,1,1,0,0,0
+2026-12-23,BOM,Saudi Arabian,1,1,1,0,41
+2026-12-23,BOM,Singapore,1,1,1,0,38
+2026-12-23,BOM,SpiceJet,7,0,0,7,0
+2026-12-23,BOM,SriLankan,2,2,2,0,131
+2026-12-23,BOM,Star Air,2,1,1,1,168
+2026-12-23,BOM,SWISS,1,1,0,0,0
+2026-12-23,BOM,Thai  International,1,1,1,0,40
+2026-12-23,BOM,Thai Vietjet Air,2,2,2,0,122
+2026-12-23,BOM,Turkish,1,1,1,0,31
+2026-12-23,BOM,VietJetAir,1,1,0,0,0
+2026-12-23,BOM,Vietnam,1,1,1,0,52
+2026-12-23,BOM,Virgin Atlantic,2,2,1,0,45
+2026-12-23,HYD,Air Arabia,1,1,1,0,111
+2026-12-23,HYD,AirAsia,1,0,0,0,0
+2026-12-23,HYD,Air India,15,13,7,0,320
+2026-12-23,HYD,Air India Express,18,13,4,0,209
+2026-12-23,HYD,Akasa Air,2,0,0,0,0
+2026-12-23,HYD,Alliance Air,2,0,0,0,0
+2026-12-23,HYD,Blue Dart Aviation,1,1,0,0,0
+2026-12-23,HYD,British,1,1,0,0,0
+2026-12-23,HYD,Cathay Pacific,1,0,0,0,0
+2026-12-23,HYD,Emirates,3,2,1,0,33
+2026-12-23,HYD,Etihad,1,1,1,0,31
+2026-12-23,HYD,flydubai,1,1,1,0,100
+2026-12-23,HYD,flynas,1,1,1,0,79
+2026-12-23,HYD,Ghodawat Enterprises,3,3,0,0,0
+2026-12-23,HYD,Gulf Air,1,1,0,0,0
+2026-12-23,HYD,IndiGo,185,127,19,0,1028
+2026-12-23,HYD,Jazeera,1,0,0,0,0
+2026-12-23,HYD,KLM,1,1,0,0,0
+2026-12-23,HYD,Kuwait,1,1,1,0,135
+2026-12-23,HYD,Malaysia,1,0,0,0,0
+2026-12-23,HYD,Nok Air,1,0,0,0,0
+2026-12-23,HYD,Qatar,1,0,0,0,0
+2026-12-23,HYD,SalamAir,1,1,1,0,39
+2026-12-23,HYD,Saudi Arabian,1,1,0,0,0
+2026-12-23,HYD,Singapore,1,0,0,0,0
+2026-12-23,HYD,SriLankan,1,1,0,0,0
+2026-12-23,HYD,Star Air,2,0,0,0,0
+2026-12-23,HYD,Thai AirAsia,1,0,0,0,0
+2026-12-23,HYD,Thai  International,2,1,0,0,0
+2026-12-23,HYD,Vietnam,1,0,0,0,0

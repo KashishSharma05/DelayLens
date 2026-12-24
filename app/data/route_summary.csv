@@ -1,291 +1,291 @@
 origin,dest,dest_name,is_international,flights,tracked_flights,late_flights,cancelled_flights,avg_minutes_when_late
-BLR,ADD,Addis Ababa,t,41,22,2,0,37
-BLR,AGR,Agra,f,69,66,10,0,36
-BLR,AGX,Agatti Island,f,41,23,5,0,85
-BLR,AMD,Ahmedabad,f,888,476,117,0,60
-BLR,AMS,Amsterdam,t,66,54,14,1,72
-BLR,ATQ,Amritsar,f,73,71,9,0,75
-BLR,AUH,Abu Dhabi,t,402,289,76,0,57
-BLR,BAH,Manama,t,144,137,29,0,55
-BLR,BBI,Bhubaneswar,f,557,362,70,0,69
-BLR,BDQ,Vadodara,f,93,89,30,0,45
+BLR,ADD,Addis Ababa,t,42,23,2,0,37
+BLR,AGR,Agra,f,70,67,10,0,36
+BLR,AGX,Agatti Island,f,42,24,5,0,85
+BLR,AMD,Ahmedabad,f,899,484,119,0,59
+BLR,AMS,Amsterdam,t,67,55,14,1,72
+BLR,ATQ,Amritsar,f,74,72,9,0,75
+BLR,AUH,Abu Dhabi,t,407,293,78,0,56
+BLR,BAH,Manama,t,146,139,30,0,54
+BLR,BBI,Bhubaneswar,f,565,369,70,0,69
+BLR,BDQ,Vadodara,f,94,90,31,0,45
 BLR,BEK,Bareilly,f,33,29,7,0,87
-BLR,BHO,Bhopal,f,145,132,24,0,40
-BLR,BKK,Bangkok,t,263,209,69,0,46
-BLR,BLR,Bangalore,f,62,58,11,0,69
-BLR,BOM,Mumbai,f,2731,1925,592,2,63
-BLR,CCJ,Calicut,f,330,148,20,0,52
-BLR,CCU,Kolkata,f,1608,986,237,0,76
-BLR,CDG,Paris,t,77,71,33,0,79
-BLR,CJB,Coimbatore,f,351,272,51,0,62
-BLR,CMB,Colombo,t,242,235,59,0,71
-BLR,CNN,Kannur,f,123,58,4,0,97
-BLR,COK,Kochi,f,1038,749,156,0,64
-BLR,DBR,Darbhanga,f,102,34,6,0,54
-BLR,DED,Dehradun,f,161,125,18,0,59
-BLR,DEL,New Delhi,f,3448,2156,291,0,78
-BLR,DGH,Deoghar,f,80,56,11,0,37
+BLR,BHO,Bhopal,f,147,134,24,0,40
+BLR,BKK,Bangkok,t,267,213,71,0,45
+BLR,BLR,Bangalore,f,63,59,11,0,69
+BLR,BOM,Mumbai,f,2772,1958,606,2,63
+BLR,CCJ,Calicut,f,335,150,20,0,52
+BLR,CCU,Kolkata,f,1630,999,240,0,77
+BLR,CDG,Paris,t,78,72,33,0,79
+BLR,CJB,Coimbatore,f,356,276,51,0,62
+BLR,CMB,Colombo,t,245,238,59,0,71
+BLR,CNN,Kannur,f,125,60,5,0,96
+BLR,COK,Kochi,f,1052,761,160,0,63
+BLR,DBR,Darbhanga,f,104,35,6,0,54
+BLR,DED,Dehradun,f,163,127,18,0,59
+BLR,DEL,New Delhi,f,3491,2192,310,0,77
+BLR,DGH,Deoghar,f,81,57,12,0,37
 BLR,DMK,Bangkok,t,79,47,20,7,49
-BLR,DOH,Doha,t,250,144,24,0,49
-BLR,DPS,Denpasar-Bali Island,t,72,69,2,0,46
-BLR,DXB,Dubai,t,384,311,125,0,52
-BLR,DXN,Gautam Buddha Nagar,f,125,71,5,0,98
-BLR,EHU,Ezhou,t,25,25,0,0,
-BLR,FRA,Frankfurt-am-Main,t,87,77,57,0,58
-BLR,GAU,Guwahati,f,551,363,64,0,56
-BLR,GBI,Kalaburagi,f,128,115,7,0,98
-BLR,GOI,Vasco da Gama,f,771,630,170,0,59
-BLR,GOP,Gorakhpur,f,182,99,22,0,59
-BLR,GOX,Mopa,f,340,202,32,0,64
+BLR,DOH,Doha,t,254,146,25,0,50
+BLR,DPS,Denpasar-Bali Island,t,73,70,2,0,46
+BLR,DXB,Dubai,t,389,316,127,0,52
+BLR,DXN,Gautam Buddha Nagar,f,127,72,5,0,98
+BLR,EHU,Ezhou,t,26,26,0,0,
+BLR,FRA,Frankfurt-am-Main,t,88,78,58,0,58
+BLR,GAU,Guwahati,f,559,367,66,0,57
+BLR,GBI,Kalaburagi,f,130,116,7,0,98
+BLR,GOI,Vasco da Gama,f,782,639,173,0,59
+BLR,GOP,Gorakhpur,f,184,100,22,0,59
+BLR,GOX,Mopa,f,346,207,32,0,64
 BLR,GWL,Gwalior,f,46,24,7,0,65
-BLR,HAN,Hanoi,t,47,42,8,0,61
-BLR,HBX,Hubli,f,150,101,10,0,42
-BLR,HDO,Ghaziabad,f,80,65,9,0,63
-BLR,HKG,Hong Kong,t,73,70,31,0,51
-BLR,HKT,Phuket,t,226,119,20,1,88
-BLR,HSR,Rajkot,f,72,69,15,0,50
-BLR,HYD,Hyderabad,f,1520,1114,245,0,70
-BLR,IDR,Indore,f,321,260,47,0,59
-BLR,ISK,Nasik,f,64,50,10,0,59
+BLR,HAN,Hanoi,t,48,43,8,0,61
+BLR,HBX,Hubli,f,152,103,11,0,46
+BLR,HDO,Ghaziabad,f,81,66,10,0,66
+BLR,HKG,Hong Kong,t,74,71,32,0,51
+BLR,HKT,Phuket,t,229,120,20,1,88
+BLR,HSR,Rajkot,f,74,70,16,0,49
+BLR,HYD,Hyderabad,f,1544,1133,251,0,70
+BLR,IDR,Indore,f,326,265,47,0,59
+BLR,ISK,Nasik,f,65,51,10,0,59
 BLR,IXA,Agartala,f,50,50,15,0,41
-BLR,IXB,Siliguri,f,392,191,33,0,91
-BLR,IXC,Chandigarh,f,374,294,71,0,53
+BLR,IXB,Siliguri,f,398,194,34,0,89
+BLR,IXC,Chandigarh,f,380,299,72,0,53
 BLR,IXD,Allahabad,f,42,38,3,0,42
-BLR,IXE,Mangalore,f,564,429,91,0,53
-BLR,IXG,Belgaum,f,144,97,2,0,50
-BLR,IXM,Madurai,f,212,154,45,0,61
-BLR,IXR,Ranchi,f,383,271,68,0,58
+BLR,IXE,Mangalore,f,571,436,94,0,53
+BLR,IXG,Belgaum,f,146,98,2,0,50
+BLR,IXM,Madurai,f,215,157,47,0,61
+BLR,IXR,Ranchi,f,389,277,71,0,58
 BLR,IXU,Aurangabad,f,42,40,13,0,42
-BLR,IXZ,Port Blair,f,151,142,29,0,54
-BLR,JAI,Jaipur,f,597,355,84,0,67
-BLR,JDH,Jodhpur,f,91,62,5,0,89
-BLR,JED,Jeddah,t,184,76,40,0,71
-BLR,JLR,Jabalpur,f,79,64,23,0,60
-BLR,JRG,Jharsuguda,f,72,59,6,0,65
+BLR,IXZ,Port Blair,f,154,145,29,0,54
+BLR,JAI,Jaipur,f,608,361,88,0,65
+BLR,JDH,Jodhpur,f,92,63,5,0,89
+BLR,JED,Jeddah,t,188,78,41,0,71
+BLR,JLR,Jabalpur,f,80,65,23,0,60
+BLR,JRG,Jharsuguda,f,73,60,6,0,65
 BLR,KJB,Kurnool,f,30,22,2,0,45
-BLR,KLH,Kolkhapur,f,91,51,4,0,39
-BLR,KNU,Kanpur,f,43,36,10,0,67
-BLR,KTM,Kathmandu,t,103,19,16,0,70
-BLR,KUL,Kuala Lumpur,t,242,155,51,0,119
-BLR,KWI,Kuwait City,t,138,87,22,0,60
-BLR,LGK,Langkawi,t,29,28,3,0,60
-BLR,LHR,London,t,280,247,96,0,65
-BLR,LKO,Lucknow,f,630,383,93,0,55
-BLR,MAA,Chennai,f,1249,925,186,0,58
-BLR,MCT,Muscat,t,131,73,11,0,44
-BLR,MLE,Malé,t,73,70,12,0,64
-BLR,MRU,Port Louis,t,71,67,4,0,53
-BLR,MUC,Munich,t,57,55,27,0,59
-BLR,NAG,Naqpur,f,339,216,52,0,52
-BLR,NDC,Nanded,f,135,116,6,0,56
-BLR,NMI,Mumbai,f,589,277,55,0,55
-BLR,NRT,Tokyo,t,71,63,18,0,75
-BLR,PAT,Patna,f,515,361,68,0,52
-BLR,PNQ,Pune,f,1107,760,120,0,51
-BLR,PNY,Puducherry,f,79,46,5,0,38
-BLR,RJA,Rajahmundry,f,69,34,2,0,51
-BLR,RPR,Raipur,f,146,116,14,0,61
-BLR,SAG,Shirdi,f,80,62,9,0,39
+BLR,KLH,Kolkhapur,f,92,52,5,0,38
+BLR,KNU,Kanpur,f,44,37,10,0,67
+BLR,KTM,Kathmandu,t,104,19,16,0,70
+BLR,KUL,Kuala Lumpur,t,247,159,54,0,116
+BLR,KWI,Kuwait City,t,139,88,22,0,60
+BLR,LGK,Langkawi,t,30,29,3,0,60
+BLR,LHR,London,t,284,249,97,0,66
+BLR,LKO,Lucknow,f,637,390,97,0,55
+BLR,MAA,Chennai,f,1266,941,188,0,58
+BLR,MCT,Muscat,t,133,74,11,0,44
+BLR,MLE,Malé,t,74,71,12,0,64
+BLR,MRU,Port Louis,t,72,68,4,0,53
+BLR,MUC,Munich,t,58,56,28,0,59
+BLR,NAG,Naqpur,f,343,220,52,0,52
+BLR,NDC,Nanded,f,137,118,6,0,56
+BLR,NMI,Mumbai,f,596,281,57,0,55
+BLR,NRT,Tokyo,t,72,64,18,0,75
+BLR,PAT,Patna,f,521,366,68,0,52
+BLR,PNQ,Pune,f,1122,771,123,0,51
+BLR,PNY,Puducherry,f,80,47,5,0,38
+BLR,RJA,Rajahmundry,f,70,35,2,0,51
+BLR,RPR,Raipur,f,148,118,14,0,61
+BLR,SAG,Shirdi,f,81,63,9,0,39
 BLR,SGN,Ho Chi Minh City,t,41,38,35,0,95
-BLR,SHJ,Sharjah,t,73,71,56,0,60
-BLR,SIN,Singapore,t,297,271,97,0,47
-BLR,STV,Surat Gujarat,f,181,104,16,0,54
+BLR,SHJ,Sharjah,t,74,72,56,0,60
+BLR,SIN,Singapore,t,301,275,97,0,47
+BLR,STV,Surat Gujarat,f,183,106,16,0,54
 BLR,SXR,Srinagar,f,26,18,2,0,48
 BLR,SYD,Sydney,t,47,39,29,3,94
-BLR,TIR,Tirumala - Tirupati,f,70,46,7,0,131
-BLR,TRV,Trivandrum,f,487,325,77,0,52
-BLR,TRZ,Tiruchirappally,f,292,154,18,0,63
-BLR,UDR,Udaipur,f,187,119,12,0,82
-BLR,VDY,Vijaynagar,f,138,102,4,0,127
-BLR,VGA,Vijayawada,f,364,196,17,0,85
-BLR,VNS,Varanasi,f,534,288,66,0,63
-BLR,VTZ,Visakhapatnam,f,294,229,56,0,64
-BLR,ZRH,Zurich,t,38,33,11,0,50
-BOM,ADD,Addis Ababa,t,144,133,55,0,52
-BOM,ALA,Almaty,t,30,28,17,0,44
-BOM,AMD,Ahmedabad,f,1256,1101,525,33,54
+BLR,TIR,Tirumala - Tirupati,f,71,47,7,0,131
+BLR,TRV,Trivandrum,f,493,330,79,0,52
+BLR,TRZ,Tiruchirappally,f,295,156,18,0,63
+BLR,UDR,Udaipur,f,190,121,12,0,82
+BLR,VDY,Vijaynagar,f,140,104,4,0,127
+BLR,VGA,Vijayawada,f,369,200,17,0,85
+BLR,VNS,Varanasi,f,540,291,66,0,63
+BLR,VTZ,Visakhapatnam,f,297,230,56,0,64
+BLR,ZRH,Zurich,t,39,34,12,0,50
+BOM,ADD,Addis Ababa,t,146,135,55,0,52
+BOM,ALA,Almaty,t,31,29,18,0,44
+BOM,AMD,Ahmedabad,f,1275,1119,538,34,54
 BOM,AMM,Amman,t,46,42,14,0,80
-BOM,AMS,Amsterdam,t,145,129,58,4,85
+BOM,AMS,Amsterdam,t,147,131,60,4,83
 BOM,ATH,Athens,t,32,29,8,0,64
-BOM,ATQ,Amritsar,f,229,207,77,0,56
-BOM,AUH,Abu Dhabi,t,597,543,208,1,48
-BOM,BAH,Manama,t,219,190,111,0,74
-BOM,BBI,Bhubaneswar,f,360,326,173,1,60
-BOM,BDQ,Vadodara,f,151,136,65,3,67
+BOM,ATQ,Amritsar,f,233,211,79,0,57
+BOM,AUH,Abu Dhabi,t,605,551,212,1,48
+BOM,BAH,Manama,t,222,193,113,0,74
+BOM,BBI,Bhubaneswar,f,365,331,176,1,61
+BOM,BDQ,Vadodara,f,154,139,67,3,68
 BOM,BGW,Baghdad,t,28,26,19,0,286
-BOM,BHJ,Bhuj,f,139,127,45,2,45
-BOM,BHO,Bhopal,f,200,183,94,0,64
-BOM,BKK,Bangkok,t,562,518,236,0,61
-BOM,BLR,Bangalore,f,2402,2096,971,63,58
-BOM,CAI,Cairo,t,50,47,12,0,75
-BOM,CCJ,Calicut,f,75,67,31,1,43
-BOM,CCU,Kolkata,f,1156,1016,411,24,60
-BOM,CDG,Paris,t,85,79,38,0,61
-BOM,CGK,Jakarta,t,52,43,10,6,74
-BOM,CJB,Coimbatore,f,297,270,87,2,57
-BOM,CMB,Colombo,t,302,267,132,1,61
-BOM,CNN,Kannur,f,41,36,23,1,62
-BOM,COK,Kochi,f,714,617,326,17,59
-BOM,CPH,Copenhagen,t,50,45,19,1,69
-BOM,DAC,Dhaka,t,105,94,14,1,48
-BOM,DAR,Dar es Salaam,t,107,95,78,4,207
-BOM,DBR,Darbhanga,f,97,60,31,24,121
-BOM,DED,Dehradun,f,219,203,106,0,61
-BOM,DEL,New Delhi,f,3987,3583,1637,87,58
-BOM,DGH,Deoghar,f,60,55,39,0,54
+BOM,BHJ,Bhuj,f,142,130,47,2,45
+BOM,BHO,Bhopal,f,202,185,95,0,64
+BOM,BKK,Bangkok,t,570,526,244,0,61
+BOM,BLR,Bangalore,f,2440,2132,991,65,58
+BOM,CAI,Cairo,t,51,48,13,0,72
+BOM,CCJ,Calicut,f,76,68,31,1,43
+BOM,CCU,Kolkata,f,1170,1030,419,24,60
+BOM,CDG,Paris,t,86,80,39,0,63
+BOM,CGK,Jakarta,t,53,44,10,6,74
+BOM,CJB,Coimbatore,f,301,274,89,2,57
+BOM,CMB,Colombo,t,307,272,134,1,61
+BOM,CNN,Kannur,f,42,37,24,1,61
+BOM,COK,Kochi,f,725,626,332,19,59
+BOM,CPH,Copenhagen,t,51,46,19,1,69
+BOM,DAC,Dhaka,t,107,95,14,2,48
+BOM,DAR,Dar es Salaam,t,109,97,79,4,206
+BOM,DBR,Darbhanga,f,98,61,32,24,119
+BOM,DED,Dehradun,f,222,206,108,0,61
+BOM,DEL,New Delhi,f,4041,3634,1676,89,58
+BOM,DGH,Deoghar,f,61,56,40,0,58
 BOM,DIU,Diu,f,33,23,9,8,65
-BOM,DMM,Ad Dammam,t,82,34,18,36,101
-BOM,DOH,Doha,t,297,259,116,5,53
-BOM,DXB,Dubai,t,941,830,483,35,89
+BOM,DMM,Ad Dammam,t,83,34,18,37,101
+BOM,DOH,Doha,t,300,262,118,5,53
+BOM,DXB,Dubai,t,954,843,491,35,89
 BOM,EBB,Kampala,t,21,18,12,1,70
-BOM,EWR,Newark,t,20,18,14,0,62
+BOM,EWR,Newark,t,21,19,14,0,62
 BOM,FCO,Rome,t,23,20,13,0,60
-BOM,FJR,Fujairah,t,72,65,16,0,42
-BOM,FRA,Frankfurt-am-Main,t,133,125,86,0,58
-BOM,GAU,Guwahati,f,221,197,120,0,51
-BOM,GOI,Vasco da Gama,f,984,872,498,14,61
-BOM,GOP,Gorakhpur,f,102,80,65,13,97
-BOM,GOX,Mopa,f,465,416,234,5,59
-BOM,GWL,Gwalior,f,72,66,34,1,45
-BOM,GYD,Baku,t,71,66,33,0,49
-BOM,HAN,Hanoi,t,165,150,31,0,75
-BOM,HBX,Hubli,f,71,64,28,1,49
-BOM,HDO,Ghaziabad,f,51,46,15,1,48
-BOM,HKG,Hong Kong,t,103,98,77,0,54
-BOM,HKT,Phuket,t,244,224,95,0,52
-BOM,HND,Tokyo,t,43,40,22,0,73
-BOM,HSR,Rajkot,f,382,346,132,1,53
-BOM,HYD,Hyderabad,f,1199,1077,480,5,53
-BOM,IDR,Indore,f,497,447,217,3,53
-BOM,IST,Istanbul,t,141,134,66,0,52
-BOM,IXB,Siliguri,f,273,247,108,2,72
-BOM,IXC,Chandigarh,f,385,349,147,5,53
-BOM,IXD,Allahabad,f,128,115,69,0,49
-BOM,IXE,Mangalore,f,271,247,138,2,53
-BOM,IXJ,Jammu,f,61,53,12,0,38
-BOM,IXM,Madurai,f,72,65,36,0,58
-BOM,IXR,Ranchi,f,142,129,84,3,62
-BOM,IXU,Aurangabad,f,79,72,6,0,43
-BOM,IXZ,Port Blair,f,72,67,3,0,161
-BOM,JAI,Jaipur,f,778,691,316,9,60
-BOM,JDH,Jodhpur,f,199,185,101,0,63
-BOM,JED,Jeddah,t,341,188,109,113,104
-BOM,JFK,New York,t,58,52,29,0,70
-BOM,JGA,Jamnagar,f,198,181,70,2,60
-BOM,JLR,Jabalpur,f,52,48,29,0,61
-BOM,JSA,Jaisalmer,f,90,80,9,1,60
-BOM,KLH,Kolkhapur,f,45,28,20,4,133
-BOM,KNU,Kanpur,f,71,64,46,2,73
-BOM,KTM,Kathmandu,t,93,87,53,0,76
-BOM,KUL,Kuala Lumpur,t,173,154,131,1,104
-BOM,KWI,Kuwait City,t,206,161,26,18,52
-BOM,LHR,London,t,537,482,273,16,63
-BOM,LKO,Lucknow,f,475,438,270,2,56
-BOM,MAA,Chennai,f,1245,1122,388,4,52
-BOM,MCT,Muscat,t,337,301,175,3,62
-BOM,MED,Medina,t,56,40,28,10,69
-BOM,MLE,Malé,t,123,113,48,0,85
-BOM,MRU,Port Louis,t,104,96,38,0,76
-BOM,MUC,Munich,t,72,70,63,0,63
-BOM,NAG,Naqpur,f,493,445,161,1,57
-BOM,NBO,Nairobi,t,146,135,79,1,126
-BOM,NRT,Tokyo,t,74,64,53,0,52
-BOM,PAT,Patna,f,238,219,137,0,57
+BOM,FJR,Fujairah,t,73,66,16,0,42
+BOM,FRA,Frankfurt-am-Main,t,135,127,87,0,59
+BOM,GAU,Guwahati,f,225,201,123,0,51
+BOM,GOI,Vasco da Gama,f,998,885,508,15,61
+BOM,GOP,Gorakhpur,f,103,81,66,13,97
+BOM,GOX,Mopa,f,471,422,238,5,59
+BOM,GWL,Gwalior,f,73,67,34,1,45
+BOM,GYD,Baku,t,72,67,34,0,50
+BOM,HAN,Hanoi,t,166,151,31,0,75
+BOM,HBX,Hubli,f,72,65,29,1,49
+BOM,HDO,Ghaziabad,f,52,47,15,1,48
+BOM,HKG,Hong Kong,t,104,99,78,0,54
+BOM,HKT,Phuket,t,248,228,97,0,52
+BOM,HND,Tokyo,t,44,41,23,0,71
+BOM,HSR,Rajkot,f,387,351,135,1,53
+BOM,HYD,Hyderabad,f,1216,1094,490,5,54
+BOM,IDR,Indore,f,504,454,222,3,53
+BOM,IST,Istanbul,t,143,136,67,0,52
+BOM,IXB,Siliguri,f,277,251,109,2,72
+BOM,IXC,Chandigarh,f,391,355,150,5,52
+BOM,IXD,Allahabad,f,130,117,71,0,49
+BOM,IXE,Mangalore,f,275,251,141,2,54
+BOM,IXJ,Jammu,f,62,54,12,0,38
+BOM,IXM,Madurai,f,73,66,37,0,58
+BOM,IXR,Ranchi,f,144,131,85,3,62
+BOM,IXU,Aurangabad,f,80,73,6,0,43
+BOM,IXZ,Port Blair,f,73,68,3,0,161
+BOM,JAI,Jaipur,f,790,703,324,9,59
+BOM,JDH,Jodhpur,f,202,188,103,0,65
+BOM,JED,Jeddah,t,346,193,112,113,103
+BOM,JFK,New York,t,59,53,30,0,69
+BOM,JGA,Jamnagar,f,201,184,73,2,59
+BOM,JLR,Jabalpur,f,53,49,30,0,61
+BOM,JSA,Jaisalmer,f,92,82,9,1,60
+BOM,KLH,Kolkhapur,f,46,29,21,4,135
+BOM,KNU,Kanpur,f,72,65,47,2,73
+BOM,KTM,Kathmandu,t,95,89,55,0,76
+BOM,KUL,Kuala Lumpur,t,176,157,133,1,104
+BOM,KWI,Kuwait City,t,209,164,27,18,51
+BOM,LHR,London,t,545,489,277,17,63
+BOM,LKO,Lucknow,f,480,443,274,2,56
+BOM,MAA,Chennai,f,1262,1139,396,4,52
+BOM,MCT,Muscat,t,342,306,178,3,62
+BOM,MED,Medina,t,57,41,29,10,69
+BOM,MLE,Malé,t,125,115,49,0,83
+BOM,MRU,Port Louis,t,106,98,39,0,75
+BOM,MUC,Munich,t,73,71,64,0,70
+BOM,NAG,Naqpur,f,500,452,165,1,58
+BOM,NBO,Nairobi,t,148,137,81,1,124
+BOM,NRT,Tokyo,t,75,65,54,0,52
+BOM,PAT,Patna,f,241,222,139,0,57
 BOM,RJA,Rajahmundry,f,31,29,19,1,61
-BOM,RKT,Ras Al Khaimah,t,73,64,32,0,51
-BOM,RPR,Raipur,f,218,198,103,0,63
-BOM,RUH,Riyadh,t,178,65,31,83,74
+BOM,RKT,Ras Al Khaimah,t,74,65,33,0,50
+BOM,RPR,Raipur,f,221,201,105,0,63
+BOM,RUH,Riyadh,t,180,66,32,84,74
 BOM,SEZ,Mahe Island,t,41,39,26,0,45
-BOM,SGN,Ho Chi Minh City,t,72,65,35,0,70
-BOM,SHJ,Sharjah,t,217,197,127,0,67
-BOM,SIN,Singapore,t,413,381,170,0,53
-BOM,SXR,Srinagar,f,197,183,30,0,65
-BOM,TRV,Trivandrum,f,220,203,91,0,57
+BOM,SGN,Ho Chi Minh City,t,74,67,36,0,70
+BOM,SHJ,Sharjah,t,220,200,129,0,68
+BOM,SIN,Singapore,t,419,387,172,0,53
+BOM,SXR,Srinagar,f,199,185,31,0,69
+BOM,TRV,Trivandrum,f,223,206,93,0,57
 BOM,TRZ,Tiruchirappally,f,31,30,18,0,55
-BOM,UDR,Udaipur,f,446,402,236,6,54
-BOM,VGA,Vidzhayavada,f,113,101,64,1,68
-BOM,VNS,Varanasi,f,467,396,215,26,55
-BOM,VTZ,Visakhapatnam,f,52,41,2,1,39
-BOM,YYZ,Toronto,t,19,17,13,0,44
-BOM,ZRH,Zurich,t,72,69,22,0,39
-HYD,AMD,Ahmedabad,f,364,334,25,0,49
-HYD,AMS,Amsterdam,t,32,29,7,1,77
-HYD,AUH,Abu Dhabi,t,284,259,79,0,57
-HYD,BAH,Manama,t,81,69,8,0,50
-HYD,BBI,Bhubaneswar,f,300,273,63,0,56
-HYD,BDQ,Vadodara,f,76,73,19,0,42
-HYD,BHO,Bhopal,f,72,69,14,0,52
-HYD,BKK,Bangkok,t,157,128,14,0,44
-HYD,BLR,Bangalore,f,1267,1021,203,0,74
-HYD,BOM,Mumbai,f,1200,993,250,13,53
-HYD,CCJ,Calicut,f,87,48,3,0,47
-HYD,CCU,Kolkata,f,541,414,51,0,55
-HYD,CDP,Kuddapakh,f,72,66,10,0,66
-HYD,CJB,Coimbatore,f,281,151,23,0,58
-HYD,CMB,Colombo,t,112,61,14,0,136
+BOM,UDR,Udaipur,f,453,409,241,6,54
+BOM,VGA,Vidzhayavada,f,115,103,66,1,68
+BOM,VNS,Varanasi,f,474,402,219,27,56
+BOM,VTZ,Visakhapatnam,f,53,42,2,1,39
+BOM,YYZ,Toronto,t,20,18,14,0,43
+BOM,ZRH,Zurich,t,73,70,22,0,39
+HYD,AMD,Ahmedabad,f,370,340,27,0,49
+HYD,AMS,Amsterdam,t,33,30,7,1,77
+HYD,AUH,Abu Dhabi,t,287,261,81,0,56
+HYD,BAH,Manama,t,82,70,8,0,50
+HYD,BBI,Bhubaneswar,f,306,278,64,0,56
+HYD,BDQ,Vadodara,f,77,74,19,0,42
+HYD,BHO,Bhopal,f,73,70,14,0,52
+HYD,BKK,Bangkok,t,160,130,14,0,44
+HYD,BLR,Bangalore,f,1286,1037,204,0,74
+HYD,BOM,Mumbai,f,1216,1004,252,13,53
+HYD,CCJ,Calicut,f,89,48,3,0,47
+HYD,CCU,Kolkata,f,549,419,51,0,55
+HYD,CDP,Kuddapakh,f,73,67,10,0,66
+HYD,CJB,Coimbatore,f,284,153,23,0,58
+HYD,CMB,Colombo,t,113,62,14,0,136
 HYD,CNN,Kannur,f,51,28,2,0,31
-HYD,COK,Kochi,f,370,322,34,0,49
-HYD,DBR,Darbhanga,f,117,68,5,0,68
-HYD,DED,Dehradun,f,78,72,1,0,145
-HYD,DEL,New Delhi,f,1773,1200,130,10,49
-HYD,DMK,Bangkok,t,55,27,8,0,51
+HYD,COK,Kochi,f,376,327,34,0,49
+HYD,DBR,Darbhanga,f,118,69,5,0,68
+HYD,DED,Dehradun,f,79,73,1,0,145
+HYD,DEL,New Delhi,f,1798,1216,140,10,49
+HYD,DMK,Bangkok,t,57,27,8,0,51
 HYD,DMM,Ad Dammam,t,82,31,6,0,61
-HYD,DOH,Doha,t,216,139,7,1,75
-HYD,DXB,Dubai,t,407,355,125,0,51
+HYD,DOH,Doha,t,219,141,7,1,75
+HYD,DXB,Dubai,t,413,359,127,0,52
 HYD,FRA,Frankfurt-am-Main,t,59,57,29,0,47
-HYD,GAU,Guwahati,f,155,146,20,0,62
-HYD,GOI,Vasco da Gama,f,303,196,46,0,51
-HYD,GOP,Gorakhpur,f,72,66,3,0,63
-HYD,GOX,Mopa,f,405,263,43,0,66
-HYD,HAN,Hanoi,t,29,19,5,0,125
-HYD,HBX,Hubli,f,72,41,5,0,48
-HYD,HKG,Hong Kong,t,73,55,15,0,60
-HYD,HKT,Phuket,t,30,29,10,0,41
-HYD,HSR,Rajkot,f,51,19,5,0,41
+HYD,GAU,Guwahati,f,158,149,21,0,66
+HYD,GOI,Vasco da Gama,f,308,199,46,0,51
+HYD,GOP,Gorakhpur,f,73,67,3,0,63
+HYD,GOX,Mopa,f,412,267,43,0,66
+HYD,HAN,Hanoi,t,30,19,5,0,125
+HYD,HBX,Hubli,f,73,42,5,0,48
+HYD,HKG,Hong Kong,t,74,55,15,0,60
+HYD,HKT,Phuket,t,31,30,10,0,41
+HYD,HSR,Rajkot,f,52,19,5,0,41
 HYD,HYD,Hyderabad,f,32,32,1,0,52
-HYD,IDR,Indore,f,198,137,30,0,47
-HYD,ISK,Nasik,f,72,22,0,0,
-HYD,IXB,Siliguri,f,205,139,28,0,61
-HYD,IXC,Chandigarh,f,144,124,26,0,55
+HYD,IDR,Indore,f,201,139,31,0,47
+HYD,ISK,Nasik,f,73,22,0,0,
+HYD,IXB,Siliguri,f,208,141,29,0,61
+HYD,IXC,Chandigarh,f,146,126,27,0,55
 HYD,IXD,Allahabad,f,31,29,5,0,91
-HYD,IXE,Mangalore,f,167,102,4,0,56
-HYD,IXG,Belgaum,f,72,40,6,0,58
-HYD,IXM,Madurai,f,88,74,4,0,38
-HYD,IXR,Ranchi,f,144,87,15,0,41
-HYD,IXU,Aurangabad,f,74,58,2,0,86
-HYD,IXZ,Port Blair,f,78,72,3,0,68
-HYD,JAI,Jaipur,f,253,139,22,0,43
-HYD,JDH,Jodhpur,f,55,53,11,0,45
-HYD,JED,Jeddah,t,168,83,19,0,69
-HYD,JLR,Dzhabalpur,f,72,20,1,0,37
-HYD,KLH,Kolkhapur,f,72,52,4,0,40
-HYD,KUL,Kuala Lumpur,t,139,65,18,0,51
-HYD,KWI,Kuwait City,t,171,153,25,0,51
-HYD,LHR,London,t,72,67,6,1,76
-HYD,LKO,Lucknow,f,187,169,44,0,56
-HYD,MAA,Chennai,f,719,582,130,0,46
-HYD,MCT,Muscat,t,186,103,9,0,67
-HYD,MED,Medina,t,35,17,2,17,41
-HYD,NAG,Naqpur,f,146,88,4,0,38
+HYD,IXE,Mangalore,f,170,104,5,0,52
+HYD,IXG,Belgaum,f,73,41,6,0,58
+HYD,IXM,Madurai,f,90,76,4,0,38
+HYD,IXR,Ranchi,f,146,88,15,0,41
+HYD,IXU,Aurangabad,f,75,59,2,0,86
+HYD,IXZ,Port Blair,f,80,74,3,0,68
+HYD,JAI,Jaipur,f,257,141,22,0,43
+HYD,JDH,Jodhpur,f,56,54,11,0,45
+HYD,JED,Jeddah,t,170,85,19,0,69
+HYD,JLR,Dzhabalpur,f,73,20,1,0,37
+HYD,KLH,Kolkhapur,f,73,52,4,0,40
+HYD,KUL,Kuala Lumpur,t,141,65,18,0,51
+HYD,KWI,Kuwait City,t,174,155,26,0,54
+HYD,LHR,London,t,73,68,6,1,76
+HYD,LKO,Lucknow,f,189,171,45,0,56
+HYD,MAA,Chennai,f,731,591,131,0,46
+HYD,MCT,Muscat,t,188,104,10,0,64
+HYD,MED,Medina,t,36,18,2,17,41
+HYD,NAG,Naqpur,f,148,89,4,0,38
 HYD,NDC,Nanded,f,50,50,0,0,
-HYD,NMI,Mumbai,f,139,33,9,0,46
-HYD,PAT,Patna,f,250,171,27,0,46
-HYD,PNQ,Pune,f,554,350,40,0,139
-HYD,PNY,Puduchcheri,f,71,64,7,0,49
-HYD,RJA,Rajahmundry,f,363,212,23,0,48
-HYD,RKT,Ras Al Khaimah,t,58,38,1,0,32
-HYD,RPR,Raipur,f,299,77,21,0,55
-HYD,RUH,Riyadh,t,190,75,41,0,91
-HYD,SAG,Shirdi,f,176,103,9,0,45
+HYD,NMI,Mumbai,f,141,33,9,0,46
+HYD,PAT,Patna,f,252,173,27,0,46
+HYD,PNQ,Pune,f,562,353,41,0,136
+HYD,PNY,Puduchcheri,f,72,65,7,0,49
+HYD,RJA,Rajahmundry,f,368,216,23,0,48
+HYD,RKT,Ras Al Khaimah,t,59,38,1,0,32
+HYD,RPR,Raipur,f,303,78,21,0,55
+HYD,RUH,Riyadh,t,191,76,42,0,90
+HYD,SAG,Shirdi,f,179,104,9,0,45
 HYD,SGN,Ho Chi Minh City,t,31,20,13,0,60
-HYD,SHJ,Sharjah,t,144,116,55,0,78
-HYD,SIN,Singapore,t,193,141,57,0,38
-HYD,STV,Surat,f,69,45,3,0,101
+HYD,SHJ,Sharjah,t,146,117,56,0,79
+HYD,SIN,Singapore,t,195,141,57,0,38
+HYD,STV,Surat,f,70,46,3,0,101
 HYD,SXR,Srinagar,f,44,33,2,0,48
-HYD,TIR,Tirumala - Tirupati,f,460,362,40,0,57
-HYD,TRV,Trivandrum,f,147,129,19,0,54
-HYD,TRZ,Tiruchirappally,f,72,69,10,0,64
-HYD,UDR,Udaipur,f,92,85,8,0,48
-HYD,VGA,Vidzhayavada,f,308,141,26,0,59
-HYD,VNS,Varanasi,f,226,150,25,0,46
-HYD,VTZ,Visakhapatnam,f,522,428,69,22,52
+HYD,TIR,Tirumala - Tirupati,f,466,368,41,0,57
+HYD,TRV,Trivandrum,f,150,131,19,0,54
+HYD,TRZ,Tiruchirappally,f,73,70,10,0,64
+HYD,UDR,Udaipur,f,94,86,8,0,48
+HYD,VGA,Vidzhayavada,f,312,143,28,0,58
+HYD,VNS,Varanasi,f,229,152,25,0,46
+HYD,VTZ,Visakhapatnam,f,529,434,71,22,52
