@@ -53,3 +53,4 @@ data_until,days_of_data,train_flights,test_flights,best_model,roc_auc,average_pr
 2026-12-22,72,59946,1461,Random forest,0.7868,0.6951,42.6,0.7752
 2026-12-23,73,60482,1870,Logistic regression,0.8326,0.7891,41.2,0.811
 2026-12-24,74,61418,1859,Random forest,0.8549,0.8268,42.9,0.8415
+2026-12-25,75,62371,1815,Random forest,0.7966,0.7115,44.6,0.7896
