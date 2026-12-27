@@ -1,5 +1,5 @@
 airport,previous_leg,tracked_flights,late_flights
-BLR,aircraft arrived late,328,224
-BLR,aircraft arrived on time,2016,378
+BLR,aircraft arrived late,333,227
+BLR,aircraft arrived on time,2040,378
 HYD,aircraft arrived late,256,196
-HYD,aircraft arrived on time,1553,186
+HYD,aircraft arrived on time,1561,186
