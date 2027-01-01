@@ -1,11 +1,11 @@
 {
- "data_until": "2026-12-30",
- "days_of_data": 80,
- "train_flights": 66875,
- "train_days": 78,
- "test_flights": 1852,
+ "data_until": "2026-12-31",
+ "days_of_data": 81,
+ "train_flights": 67805,
+ "train_days": 79,
+ "test_flights": 1860,
  "test_days": 2,
- "test_late_pct": 26.8,
+ "test_late_pct": 26.9,
  "best_model": "Neural network (MLP)",
  "flag_share_pct": 20,
  "features": 20
